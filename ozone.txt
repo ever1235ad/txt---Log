@@ -1,0 +1,6 @@
+1.
+ozone 获取你的elf或axf文件执行，如果地址有问题，需重新编译一遍改变axf或elf文件中的地址。
+2.
+ozone 修改的是arm处理器里的内存不会修改你写的源程序。
+3.
+ozone需要jlink驱动，clion的ocd需要用zadig修改jlink为普通usb，想要改回来打开jlink源文件->找到usbdriver->x64->找到dpinst-x64.exe,双击即可
